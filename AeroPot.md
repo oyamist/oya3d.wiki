@@ -7,6 +7,6 @@ OyaMist&trade; aeropots are "3DP netpots without nets" that provide:
 * anchoring holes that accommodate locking collars for improved stability
 
 ### STL
-* [AeroPot 2"](https://github.com/oyamist/oya3d/blob/master/STL/OYA-AeroPot2.stl) 
-* [AeroPot 3"](https://github.com/oyamist/oya3d/blob/master/STL/OYA-AeroPot3.stl)
+* [AeroPot 2"/50mm](https://github.com/oyamist/oya3d/blob/master/STL/OYA-AeroPot2.stl) 
+* [AeroPot 3"/76mm](https://github.com/oyamist/oya3d/blob/master/STL/OYA-AeroPot3.stl)
 
