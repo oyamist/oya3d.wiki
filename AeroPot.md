@@ -1,6 +1,6 @@
 OyaMist&trade; aeropots are "3DP netpots without nets" that provide:
 
-* unrestricted mist/spray access to roots, ideal for cloning
+* unrestricted mist/spray access to roots, ideal for cloning with high-pressure aeroponics (HPA)
 * wide flange for minimizing plant tip-overs 
 * hexagonal shape for close packing in compact grow spaces
 * easy removal of neoprene collars
