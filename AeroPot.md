@@ -5,3 +5,8 @@ OyaMist&trade; aeropots are "3DP netpots without nets" that provide:
 * hexagonal shape for close packing in compact grow spaces
 * easy removal of neoprene collars
 * anchoring holes that accommodate locking collars for improved stability
+
+### STL
+* [AeroPot 2"](https://github.com/oyamist/oya3d/blob/master/STL/OYA-AeroPot2.stl) 
+* [AeroPot 3"](https://github.com/oyamist/oya3d/blob/master/STL/OYA-AeroPot3.stl)
+
