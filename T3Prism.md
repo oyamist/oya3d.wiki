@@ -8,5 +8,7 @@ The OyaMist&trade; T3Prism is a [tensegrity 3-prism](http://tensegritywiki.com/p
 The OyaMist&trade; T3Prism can be made in different sizes and materials. For example, T3Prism with
 3' struts is used as a plant trellis for OyaMist 30-gallon bioreactors.
 
-<img src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-trellis.jpg"/>
+<img src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-trellis.jpg" 
+    style="-webkit-transform: rotate(90deg)"
+/>
 
