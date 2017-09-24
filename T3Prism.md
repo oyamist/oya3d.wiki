@@ -9,6 +9,6 @@ The OyaMist&trade; T3Prism can be made in different sizes and materials. For exa
 3' struts is used as a plant trellis for OyaMist 30-gallon bioreactors.
 
 <img src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-trellis.jpg" 
-    style="-webkit-transform: rotate(90deg)"
+    style="-webkit-transform: rotate(90deg)" height=200px
 />
 
