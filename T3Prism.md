@@ -12,18 +12,28 @@ use four colors as a visualization aid for assembly.
 #### Materials
 1. [3D printed vertexes](https://github.com/oyamist/oya3d/blob/master/STL/T-Prism_Vertex.stl) (6)
 1. 40" [Paracord 550 Type III - Graphite](http://a.co/4qz9rRs): for strut bow tendons (3)
-1. 90" rust paracord for bottom face tendons (1)
+1. 90" [Paracord 550 TYpe III - Rust](http://a.co/6fM2E75) for bottom face tendons (1)
 1. 90" goldenrod paracord for top face tendons (1)
 1. xx" baby blue paracord for drawcord tendons face (3)
 1. 3/8"x36" wooden dowels (3)
 1. [3D printed vertex end caps](https://github.com/oyamist/oya3d/blob/master/STL/T-Prism_EndCap.stl) (6)
 
-#### Step 1. Create bow struts
+#### Step 1. Create bow struts (3)
 Normally tensegrity struts are straight, but straight struts interfere with plant growth. The T3Prism Plant Trellis
 uses bow struts that bend out of the way of plant growth. To create a bow strut, take a 40" length
 of the Graphite Paracord and tie an overhand knot on each end. The two knots should be 35" apart. Attach
 two T-Prism Vertex Ends to each dowel and create a bow using the paracord. IMPORTANT: USE SAFETY GOGGLE
-FOR EYE PROTECTION WHEN STRINGING THE BOW STRUTS
+FOR EYE PROTECTION WHEN STRINGING THE BOW STRUTS.
 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" height=200px/></a>
+
+#### Step 2. Tie bottom cord
+Tie the [Paracord 550 Type III - Rust](http://a.co/6fM2E75) into a 16" equilateral
+triangle with an overhand knot in each corner. The knots should be 16" apart. This is
+a bit tricky, but the following may help.
+
+2a) Fold the paracord in half and tape off the folded paracord 8" from the fold.
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" height=200px/></a>
+
