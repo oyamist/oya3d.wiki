@@ -18,9 +18,9 @@ use four colors as a visualization aid for assembly.
 1. 3/8"x36" wooden dowels (3)
 1. [3D printed vertex end caps](https://github.com/oyamist/oya3d/blob/master/STL/T-Prism_EndCap.stl) (6)
 
-#### Step 1. Create bowed struts
-Normally tensegrity struts are straight, but straight struts block plant growth. The T3Prism Plant Trellis
-uses bowed struts that bend out of the way of plant growth. To create a bowed strut, take a 40" length
+#### Step 1. Create bow struts
+Normally tensegrity struts are straight, but straight struts interfere with plant growth. The T3Prism Plant Trellis
+uses bow struts that bend out of the way of plant growth. To create a bow strut, take a 40" length
 of the Graphite Paracord and tie an overhand knot on each end. The two knots should be 35" apart. Attach
 two T-Prism Vertex Ends to each dowel and create a bow using the paracord. IMPORTANT: USE SAFETY GOGGLE
 FOR EYE PROTECTION WHEN STRINGING THE BOW STRUTS
