@@ -45,4 +45,7 @@ Step 2c) Tie two additional overhand knots starting 16" from the tape.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust3.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust3.jpg" height=200px/></a>
 
+Remove the tape and you will have a 16" equilateral triangle with loops at each of the vertexes.
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust4.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust4.jpg" height=200px/></a>
 
