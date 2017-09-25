@@ -34,6 +34,6 @@ triangle with an overhand knot in each corner. The knots should be 16" apart. Th
 a bit tricky, but the following may help.
 
 2a) Fold the paracord in half and tape off the folded paracord 8" from the fold.
-<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" height=200px/></a>
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust1.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust1.jpg" height=200px/></a>
 
