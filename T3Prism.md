@@ -33,7 +33,11 @@ Tie the [Paracord 550 Type III - Rust](http://a.co/6fM2E75) into a 16" equilater
 triangle with an overhand knot in each corner. The knots should be 16" apart. This is
 a bit tricky, but the following may help.
 
-2a) Fold the paracord in half and tape off the folded paracord 8" from the fold.
+Step 2a) Fold the paracord in half and tape off an 8" length from the fold.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust1.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust1.jpg" height=200px/></a>
+
+Step 2b) Use an overhand knot to tie off a short bight of each of the long strands at the tape.
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust2.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust2.jpg" height=200px/></a>
 
