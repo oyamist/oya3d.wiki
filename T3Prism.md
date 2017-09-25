@@ -13,7 +13,7 @@ use four colors as a visualization aid for assembly.
 1. [3D printed vertexes](https://github.com/oyamist/oya3d/blob/master/STL/T-Prism_Vertex.stl) (6)
 1. 40" [Paracord 550 Type III - Graphite](http://a.co/4qz9rRs): for strut bow tendons (3)
 1. 90" [Paracord 550 Type III - Rust](http://a.co/6fM2E75) for bottom face tendons (1)
-1. 90" [Paracord 550 Type III - Goldenrod](http://a.co/fDjiUIG) for top face tendons (1)
+1. 105" [Paracord 550 Type III - Goldenrod](http://a.co/fDjiUIG) for top face tendons (1)
 1. xx" [Paracord 550 Type III - Babye Blue](http://a.co/3LrqElh) for drawcord tendons face (3)
 1. 3/8"x36" wooden dowels (3)
 1. [3D printed vertex end caps](https://github.com/oyamist/oya3d/blob/master/STL/T-Prism_EndCap.stl) (6)
@@ -28,12 +28,12 @@ FOR EYE PROTECTION WHEN STRINGING THE BOW STRUTS.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" height=200px/></a>
 
-#### Step 2. Tie bottom cord
+#### Step 2. Tie bottom triangle cord (1)
 Tie the [Paracord 550 Type III - Rust](http://a.co/6fM2E75) into a 16" equilateral
-triangle with an overhand knot in each corner. The knots should be 16" apart. This is
+triangle with an overhand knot in each corner. The knots should be L=16" apart. This is
 a bit tricky, but the following may help.
 
-Step 2a) Fold the paracord in half and tape off an 8" length from the fold.
+Step 2a) Fold the paracord in half and tape off an L/2=8" length from the fold.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust1.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust1.jpg" height=200px/></a>
 
@@ -49,3 +49,17 @@ Remove the tape and you will have a 16" equilateral triangle with loops at each 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust4.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust4.jpg" height=200px/></a>
 
+#### Step 3. Tie top triangle cord (1)
+Within limits, the opposing top/bottom faces of a tensegrity prism can be different sizes.
+Let's make the top triangle of our T3Prism a different size than the bottom triangle. 
+Using the technique of Step 2, tie the
+[Paracord 550 Type III - Goldenrod](http://a.co/fDjiUIG) 
+into a 21" equilateral
+triangle with an overhand knot in each corner. The knots should be L=21" apart:
+
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top.jpg" height=200px/></a>
+
+
+#### TBD
+(work in progress)
