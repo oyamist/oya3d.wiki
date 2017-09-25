@@ -37,7 +37,8 @@ Step 2a) Fold the paracord in half and tape off an 8" length from the fold.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust1.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust1.jpg" height=200px/></a>
 
-Step 2b) Use an overhand knot to tie off a short bight of each of the long strands at the tape.
+Step 2b) Use an overhand knot to tie off a short bight of each of the two long strands at the tape.
+Step 2b) Tie off a short bight of each of the two long strands using an overhand knot at the tape.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust2.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust2.jpg" height=200px/></a>
 
