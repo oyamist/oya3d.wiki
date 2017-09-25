@@ -12,9 +12,9 @@ use four colors as a visualization aid for assembly.
 #### Materials
 1. [3D printed vertexes](https://github.com/oyamist/oya3d/blob/master/STL/T-Prism_Vertex.stl) (6)
 1. 40" [Paracord 550 Type III - Graphite](http://a.co/4qz9rRs): for strut bow tendons (3)
-1. 90" [Paracord 550 TYpe III - Rust](http://a.co/6fM2E75) for bottom face tendons (1)
-1. 90" goldenrod paracord for top face tendons (1)
-1. xx" baby blue paracord for drawcord tendons face (3)
+1. 90" [Paracord 550 Type III - Rust](http://a.co/6fM2E75) for bottom face tendons (1)
+1. 90" [Paracord 550 Type III - Goldenrod](http://a.co/fDjiUIG) for top face tendons (1)
+1. xx" [Paracord 550 Type III - Babye Blue](http://a.co/3LrqElh) for drawcord tendons face (3)
 1. 3/8"x36" wooden dowels (3)
 1. [3D printed vertex end caps](https://github.com/oyamist/oya3d/blob/master/STL/T-Prism_EndCap.stl) (6)
 
