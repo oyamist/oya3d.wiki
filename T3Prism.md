@@ -25,5 +25,5 @@ of the Graphite Paracord and tie an overhand knot on each end. The two knots sho
 two T-Prism Vertex Ends to each dowel and create a bow using the paracord. IMPORTANT: USE SAFETY GOGGLE
 FOR EYE PROTECTION WHEN STRINGING THE BOW STRUTS
 
-<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.png" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.png" height=200px/></a>
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" height=200px/></a>
