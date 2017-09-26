@@ -14,11 +14,11 @@ use four colors as a visualization aid for assembly.
 1. 40" [Paracord 550 Type III - Graphite](http://a.co/4qz9rRs): for strut bow tendons (3)
 1. 90" [Paracord 550 Type III - Rust](http://a.co/6fM2E75) for bottom face tendons (1)
 1. 105" [Paracord 550 Type III - Goldenrod](http://a.co/fDjiUIG) for top face tendons (1)
-1. xx" [Paracord 550 Type III - Babye Blue](http://a.co/3LrqElh) for drawcord tendons face (3)
+1. 48" [Paracord 550 Type III - Baby Blue](http://a.co/3LrqElh) for drawcord tendons (3)
 1. 3/8"x36" wooden dowels (3)
 1. [3D printed vertex end caps](https://github.com/oyamist/oya3d/blob/master/STL/T-Prism_EndCap.stl) (6)
 
-#### Step 1. Create bow struts (3)
+#### Step 1. Asseble bow struts (3)
 Normally tensegrity struts are straight, but straight struts interfere with plant growth. The T3Prism Plant Trellis
 uses bow struts that bend out of the way of plant growth. To create a bow strut, take a 40" length
 of the Graphite Paracord and tie an overhand knot on each end. The two knots should be 35" apart. Attach
@@ -28,7 +28,7 @@ FOR EYE PROTECTION WHEN STRINGING THE BOW STRUTS.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" height=200px/></a>
 
-#### Step 2. Tie bottom triangle cord (1)
+#### Step 2. Assemble bottom triangle cord (1)
 Tie the [Paracord 550 Type III - Rust](http://a.co/6fM2E75) into a 16" equilateral
 triangle with an overhand knot in each corner. The knots should be L=16" apart. This is
 a bit tricky, but the following may help.
@@ -55,7 +55,7 @@ sure that the knots are <i>opposite</i> the bow cord:
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bottom2.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bottom2.jpg" height=200px/></a>
 
-#### Step 3. Tie top triangle cord (1)
+#### Step 3. Assemble top triangle cord (1)
 Within limits, the opposing top/bottom faces of a tensegrity prism can be different sizes.
 Let's make the top triangle of our T3Prism a different size than the bottom triangle. 
 Using the technique of Step 2, tie the
@@ -71,6 +71,11 @@ Knot placement is important and affects structure shape--make
 sure that the knots are <i>opposite</i> the bow cord:
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top2.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top2.jpg" height=200px/></a>
+
+### Step 4. Assemble drawcord tendons (3)
+Tie an overhand at each end of the 
+[Paracord 550 Type III - Baby Blue](http://a.co/3LrqElh)
+drawcord tendons. Accuracy doesn't matter much here, but the knots will be about 44" apart.
 
 #### TBD
 (work in progress)
