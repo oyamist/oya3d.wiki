@@ -49,6 +49,12 @@ Remove the tape and you will have a 16" equilateral triangle with loops at each 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust4.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-rust4.jpg" height=200px/></a>
 
+Attach bottom cord to one end (i.e., the bottom vertex) of each bow strut.
+Knot placement is important and affects structure shape--make
+sure that the knots are <i>opposite</i> the bow cord:
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bottom2.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bottom2.jpg" height=200px/></a>
+
 #### Step 3. Tie top triangle cord (1)
 Within limits, the opposing top/bottom faces of a tensegrity prism can be different sizes.
 Let's make the top triangle of our T3Prism a different size than the bottom triangle. 
