@@ -60,6 +60,10 @@ triangle with an overhand knot in each corner. The knots should be L=21" apart:
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top.jpg" height=200px/></a>
 
+Attach top cord to the top vertexes of the bow struts, making sure that the knots are opposite to the bow cord.
+Knot placement is important and affects structure shape:
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top2.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top2.jpg" height=200px/></a>
 
 #### TBD
 (work in progress)
