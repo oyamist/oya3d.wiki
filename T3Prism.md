@@ -77,10 +77,10 @@ Knot placement is important and affects structure shape--make
 sure that the knots are outside the vertex and <i>opposite</i> the bow cord:
 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" height=200px/></a> Insert one knotted end:
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" height=200px/></a> Insert one knotted end
 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top4.jpg" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top4.jpg" height=200px/></a> Insert the other two knotted ends:
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top4.jpg" height=200px/></a> Insert the other two knotted ends
 
 Repeat with bottom triangle cords.
 
@@ -88,6 +88,18 @@ Repeat with bottom triangle cords.
 Tie an overhand at each end of the 
 [Paracord 550 Type III - Baby Blue](http://a.co/3LrqElh)
 drawcord tendons. Accuracy doesn't matter much here, but the knots will be about 44" apart.
+
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-drawcord1.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-drawcord1.jpg" height=200px/></a> Insert one knotted end into each bottom vertex (3)
+
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-drawcord2.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-drawcord2.jpg" height=200px/></a> Screw on the end caps (3)
+
+Flip the bows over to work on the bottom end and attach each drawcord to the neighboring strut,
+threading the cord from the outside of the slot down thru the middle:
+
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-drawcord3.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-drawcord3.jpg" height=200px/></a> 
 
 #### TBD
 (work in progress)
