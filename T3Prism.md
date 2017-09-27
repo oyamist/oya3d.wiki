@@ -74,7 +74,7 @@ triangle with an overhand knot in each corner. The knots should be L=21" apart:
 ### Step 4. Attach triangle cords to bow struts (2)
 Attach top cord to the top vertexes of the bow struts.
 Knot placement is important and affects structure shape--make
-sure that the knots are <i>opposite</i> the bow cord:
+sure that the knots are outside the vertex and <i>opposite</i> the bow cord:
 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" height=200px/></a>
