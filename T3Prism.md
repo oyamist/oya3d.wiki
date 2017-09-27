@@ -31,7 +31,7 @@ FOR EYE PROTECTION WHEN STRINGING THE BOW STRUTS.
 Temporarily tape bow struts together for ease of assembly:
 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-tape-bow.jpg" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bowtape-.jpg" height=200px/></a>
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-tape-bow-.jpg" height=200px/></a>
 
 
 #### Step 2. Assemble bottom triangle cord (1)
