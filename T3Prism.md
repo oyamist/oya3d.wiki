@@ -76,8 +76,11 @@ Attach top cord to the top vertexes of the bow struts.
 Knot placement is important and affects structure shape--make
 sure that the knots are outside the vertex and <i>opposite</i> the bow cord:
 
+Insert one knotted end:
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" height=200px/></a>
+
+Insert the other two knotted ends:
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top4.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top4.jpg" height=200px/></a>
 
