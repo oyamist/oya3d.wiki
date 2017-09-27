@@ -71,7 +71,7 @@ triangle with an overhand knot in each corner. The knots should be L=21" apart:
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top.jpg" height=200px/></a>
 
-### Step 4. Attach triangle cords to bow struts (2)
+#### Step 4. Attach triangle cords to bow struts (2)
 Attach top cord to the top vertexes of the bow struts.
 Knot placement is important and affects structure shape--make
 sure that the knots are outside the vertex and <i>opposite</i> the bow cord:
@@ -84,7 +84,7 @@ sure that the knots are outside the vertex and <i>opposite</i> the bow cord:
 
 Repeat with bottom triangle cords.
 
-### Step 5. Assemble drawcord tendons (3)
+#### Step 5. Assemble drawcord tendons (3)
 Tie an overhand at each end of the 
 [Paracord 550 Type III - Baby Blue](http://a.co/3LrqElh)
 drawcord tendons. Accuracy doesn't matter much here, but the knots will be about 44" apart.
@@ -101,5 +101,13 @@ threading the cord from the outside of the slot down thru the middle:
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-drawcord3.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-drawcord3.jpg" height=200px/></a> 
 
-#### TBD
-(work in progress)
+
+#### Step 6. Tighten
+At this point your T3Prism Trellis is collapsed for storage. To complete
+assembly, simply tighten each drawcord:
+
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-assembled.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-assembled.jpg" height=200px/></a> 
+
+Go ahead and add cotton twine for more support as needed. Some plants such as snowpeas will
+benefit a lot from the extra twine.
