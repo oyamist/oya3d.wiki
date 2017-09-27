@@ -28,6 +28,12 @@ FOR EYE PROTECTION WHEN STRINGING THE BOW STRUTS.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bow.jpg" height=200px/></a>
 
+Temporarily tape bow struts together for ease of assembly:
+
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-tape-bow.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-bowtape-.jpg" height=200px/></a>
+
+
 #### Step 2. Assemble bottom triangle cord (1)
 Tie the [Paracord 550 Type III - Rust](http://a.co/6fM2E75) into a 16" equilateral
 triangle with an overhand knot in each corner. The knots should be L=16" apart. This is
@@ -66,13 +72,19 @@ triangle with an overhand knot in each corner. The knots should be L=21" apart:
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top.jpg" height=200px/></a>
 
+### Step 4. Attach triangle cords to bow struts (2)
 Attach top cord to the top vertexes of the bow struts.
 Knot placement is important and affects structure shape--make
 sure that the knots are <i>opposite</i> the bow cord:
-<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top2.jpg" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top2.jpg" height=200px/></a>
 
-### Step 4. Assemble drawcord tendons (3)
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top3.jpg" height=200px/></a>
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top4.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-top4.jpg" height=200px/></a>
+
+Repeat with bottom triangle cords.
+
+### Step 5. Assemble drawcord tendons (3)
 Tie an overhand at each end of the 
 [Paracord 550 Type III - Baby Blue](http://a.co/3LrqElh)
 drawcord tendons. Accuracy doesn't matter much here, but the knots will be about 44" apart.
