@@ -2,6 +2,8 @@ The OyaMist&trade; T3Prism is a [tensegrity 3-prism](http://tensegritywiki.com/p
 readily available materials such as wooden dowels and paracord.
 For example, a T3Prism with 36" struts is used as a plant trellis for OyaMist 30-gallon bioreactors:
 
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-garden.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-garden.jpg" height=200px/></a>
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-trellis.png" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/t3prism-trellis.png" height=200px/></a>OyaMist&trade; T3Prism Plant Trellis
 
