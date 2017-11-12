@@ -21,8 +21,8 @@ Here is a picture of tomato seedlings after 16 days. Individual seeds were obtai
 from dehydrated tomatoes from prior crop. Note roots growing through and around clay
 pebbles. These roots will eventually support the mature plant.
 
-<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.png" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.png" height=200px/></a>
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" height=200px/></a>
 
 ### STL
 * [M75_AeroCollar](https://github.com/oyamist/oya3d/blob/master/STL/M75_AeroCollar.stl) 
