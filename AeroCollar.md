@@ -15,6 +15,7 @@ The AeroCollar locks a 2" netpot into place and screws firmly into a matching
 1. Fill remaining space of netpot with good soil.
 1. Pack down the soil tightly, adding more soil as needed to fill netpot to the brim. Packing the soil gives the roots something strong to bite into. If the soil is too loose, the seedling will topple over.
 1. Use chopstick to make one, two  or three 5mm holes in soil for seed germination.
+1. Drill a 3" hole in growing chamber surface
 1. Attach [bulkhead nut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl) to top of growing chamber with zip ties or plastic screws.
 1. Screw aerocollar into bulkhead nut and activate growing chamber.
 1. Wait two days for netpot to hydrate.
