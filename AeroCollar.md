@@ -1,10 +1,13 @@
 The 3D-printable
 [OyaMist&trade; AeroCollar&trade;](https://github.com/oyamist/oya3d/blob/master/STL/M75_AeroCollar.stl)
 provides a strong foundation for large plants (e.g., tomato, broccoli, kale)
-that would otherwise fall over using traditional netpot neoprene collar that do
+that would otherwise fall over using traditional netpot neoprene collars that do
 not provide sufficient support.
 The AeroCollar locks a 2" netpot into place and screws firmly into a matching 
 [bulkhead nut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl).
+
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar.jpg" height=400px/></a>
 
 ### Germination
 1. Snap 2" netpot into AeroCollar. It should rotate freely and not fall out of place.
