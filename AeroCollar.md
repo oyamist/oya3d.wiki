@@ -22,7 +22,7 @@ from dehydrated tomatoes from prior crop. Note roots growing through and around 
 pebbles. These roots will eventually support the mature plant.
 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" height=200px/></a>
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" height=400px/></a>
 
 ### STL
 * [M75_AeroCollar](https://github.com/oyamist/oya3d/blob/master/STL/M75_AeroCollar.stl) 
