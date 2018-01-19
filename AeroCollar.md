@@ -33,6 +33,15 @@ pebbles. These roots will eventually support the mature plant.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" height=400px/></a>
 
+### Questions
+* **Will the 2" collar choke larger plants?** Plants with large stems, such as broccoli, will do fine for up to 6 months, by which time they will already have been harvested and removed. Do not use AeroCollar for long-term growth where the stem could be constricted by the collar.
+* **How many seeds can I put in an AeroCollar?** Indoor cultivation is crowded. The more the merrier. However, broadleaf plants such as kale and broccoli may not like roommates.
+* **How do I unscrew a large plant?** The netpot turns freely in the AeroCollar. Just lift up and hold the plant while unscrewing the collar. The netpot and plant will spin freely.
+* **Why soil?** The top layer of soil, coir and/or peat moss simply holds tiny seeds in place, preventing them from slipping into oblivion through the clay pebbles. The emerging roots will soon punch through this layer into the clay pebbles. This method eliminates the need for seedling transplantation since seeds germinate directly in the netpot. Large seeds such as peas do not require a top layer of growth media.
+* **What material can I use for 3D printing?** Natural PLA is your best bet. Other materials such as colored PLA or ABS may contain toxic additives that leach into the nutrient reservoir.
+* **How do I fasten the bulhead nut to the grow surface?** Two zip-ties work well. You can also use 5mm plastic screws and nuts.
+* **How do I screw a plant back in?** Plants with bushy roots may be difficult to put back in the 3" hole. Try turning the plant as you feed the roots into the hole--the roots will turn themselves into the hole.
+
 ### STL
 * [M75_AeroCollar](https://github.com/oyamist/oya3d/blob/master/STL/M75_AeroCollar.stl) 
 * [M75_BulkheadNut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl) 
