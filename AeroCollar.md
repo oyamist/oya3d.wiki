@@ -10,9 +10,9 @@ should be sturdy enough to support heavy plants. With the AeroCollar system, you
 easily unscrew plants and remove them for inspection, harvest or transfer.
 
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar.jpg" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar.jpg" height=400px/></a>
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar.jpg" height=300px/></a>
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar-2.jpg" ><img
-    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar-2.jpg" height=400px/></a>
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar-2.jpg" height=300px/></a>
 
 ### Germination
 1. Snap 2" netpot into AeroCollar. It should rotate freely and not fall out of place.
