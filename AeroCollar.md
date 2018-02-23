@@ -14,6 +14,18 @@ easily unscrew plants and remove them for inspection, harvest or transfer.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar-2.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar-2.jpg" height=300px/></a>
 
+### Assembly
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/Misters.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/Misters.jpg" height=300px/></a>
+
+Drill a 3"/76mm hole in a stiff work surface. HDPE is ideal since it is generally food-safe and cheap.
+If you grow outdoors, be sure to use UV-treated plastic (e.g., Eagle food-safe salvage drums). For indoor growing,
+A 5-gallon bucket works well. The picture above shows a 5-gallon bucket lid.
+
+1. Drill a 3" hole in growing chamber surface
+1. Attach [bulkhead nut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl) to top of growing chamber with zip ties or plastic screws.
+1. Screw AeroCollar with netpot into bulkhead nut 
+
 ### Germination (Soil Cover Method)
 This method seals root chamber, but might result in fungus if spores are present.
 
@@ -22,10 +34,7 @@ This method seals root chamber, but might result in fungus if spores are present
 1. Fill remaining space of netpot with sterile soil, rinsed coir, and/or peat-moss. This optional layer seals the root chamber from the open air. It keeps out pests and prevents loss of water vapor.
 1. Pack down the soil tightly, adding more soil as needed to fill netpot to the brim. Packing the soil gives the roots something strong to bite into. If the soil is too loose, the seedling will topple over.
 1. Use chopstick to make one, two  or three 5mm holes in soil for seed germination.
-1. Drill a 3" hole in growing chamber surface
-1. Attach [bulkhead nut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl) to top of growing chamber with zip ties or plastic screws.
-1. Screw AeroCollar into bulkhead nut and activate growing chamber.
-1. Wait two days for netpot to hydrate.
+1. Wait a day or two for netpot to hydrate.
 1. Add seeds and germinate under full but cool light.
 
 ### Germination (Paper Towel Method)
@@ -33,13 +42,10 @@ This method is less work but may let some water vapor escape, increasing canopy 
 
 1. Snap 2" netpot into AeroCollar. It should rotate freely and not fall out of place.
 1. Fill netpot with clay pebbles.
-1. Drill a 3" hole in growing chamber surface
-1. Attach [bulkhead nut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl) to top of growing chamber with zip ties or plastic screws.
-1. Screw AeroCollar into bulkhead nut and activate growing chamber.
-1. Wait two days for netpot to hydrate.
 1. Put seed(s) onto 10x30mm strip of wet paper towel.
 1. Slip wet paper tower strip between clay pebbles.
-1. Germinate under full but cool light.
+1. Wait a few hours for netpot to hydrate.
+1. Add seeds and germinate under full but cool light.
 
 Here is a picture of tomato seedlings after 12-16 days. Individual seeds were obtained
 from dehydrated tomatoes from prior crop. Note roots growing through and around clay
