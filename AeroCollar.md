@@ -25,6 +25,7 @@ A 5-gallon bucket works well. The picture above shows a 5-gallon bucket lid.
 1. Drill a 3" hole in growing chamber surface
 1. Attach [bulkhead nut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl) to top of growing chamber with zip ties or plastic screws.
 1. Screw AeroCollar with netpot into bulkhead nut 
+1. Cover grow chamber with aluminum foil to eliminate algae. Aluminum foil works better than paint because it reflects heat. If possible, use 1/8" reflective insulation.
 
 ### Germination (Soil Cover Method)
 This method seals root chamber, but might result in fungus if spores are present.
