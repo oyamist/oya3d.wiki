@@ -14,10 +14,12 @@ easily unscrew plants and remove them for inspection, harvest or transfer.
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar-2.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/aerocollar-2.jpg" height=300px/></a>
 
-### Germination
+### Germination (Soil Cover Method)
+This method seals root chamber, but might result in fungus if spores are present.
+
 1. Snap 2" netpot into AeroCollar. It should rotate freely and not fall out of place.
 1. Fill netpot with clay pebbles up to almost 10mm below netpot brim. 
-1. Fill remaining space of netpot with sterile soil, coir, and/or peat-moss.
+1. Fill remaining space of netpot with sterile soil, rinsed coir, and/or peat-moss. This optional layer seals the root chamber from the open air. It keeps out pests and prevents loss of water vapor.
 1. Pack down the soil tightly, adding more soil as needed to fill netpot to the brim. Packing the soil gives the roots something strong to bite into. If the soil is too loose, the seedling will topple over.
 1. Use chopstick to make one, two  or three 5mm holes in soil for seed germination.
 1. Drill a 3" hole in growing chamber surface
@@ -26,10 +28,25 @@ easily unscrew plants and remove them for inspection, harvest or transfer.
 1. Wait two days for netpot to hydrate.
 1. Add seeds and germinate under full but cool light.
 
-Here is a picture of tomato seedlings after 16 days. Individual seeds were obtained
+### Germination (Paper Towel Method)
+This method is less work but may let some water vapor escape, increasing canopy humidity. Introduce a fan to circulate air as necessary.
+
+1. Snap 2" netpot into AeroCollar. It should rotate freely and not fall out of place.
+1. Fill netpot with clay pebbles.
+1. Drill a 3" hole in growing chamber surface
+1. Attach [bulkhead nut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl) to top of growing chamber with zip ties or plastic screws.
+1. Screw AeroCollar into bulkhead nut and activate growing chamber.
+1. Wait two days for netpot to hydrate.
+1. Put seed(s) onto 10x30mm strip of wet paper towel.
+1. Slip wet paper tower strip between clay pebbles.
+1. Germinate under full but cool light.
+
+Here is a picture of tomato seedlings after 12-16 days. Individual seeds were obtained
 from dehydrated tomatoes from prior crop. Note roots growing through and around clay
 pebbles. These roots will eventually support the mature plant.
 
+<a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/Sprout.jpg" ><img
+    src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/Sprout.jpg" height=300px/></a>
 <a href="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" ><img
     src="https://raw.githubusercontent.com/wiki/oyamist/oya3d/images/netpot.jpg" height=400px/></a>
 
