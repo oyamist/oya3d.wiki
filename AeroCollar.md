@@ -20,7 +20,7 @@ easily unscrew plants and remove them for inspection, harvest or transfer.
 
 Drill a 3"/76mm hole in a stiff work surface. HDPE is ideal since it is generally food-safe and cheap.
 If you grow outdoors, be sure to use UV-treated plastic (e.g., Eagle food-safe salvage drums). For indoor growing,
-A 5-gallon bucket works well. The picture above shows a 5-gallon bucket lid.
+a 5-gallon bucket works well. The picture above shows a 5-gallon bucket lid.
 
 1. Drill a 3" hole in growing chamber surface
 1. Attach [bulkhead nut](https://github.com/oyamist/oya3d/blob/master/STL/M75_BulkheadNut.stl) to top of growing chamber with zip ties or plastic screws.
